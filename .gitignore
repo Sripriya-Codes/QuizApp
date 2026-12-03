@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+build/
+dist/
+.buildozer/
+bin/
+.vscode/
+*.spec
+.vscode/
+*.log
