@@ -30,7 +30,7 @@ Python, Kivy, FastAPI, SQLAlchemy, PostgreSQL (Prisma Postgres), JWT, bcrypt, Py
    uvicorn app.main:app --reload
 3. Frontend: from the frontend folder run:
    python main.py
-   The app connects to http://127.0.0.1:8000 by default, so start the backend first.
+   The app connects to the deployed API by default. To use a local backend, set QUIZAPP_API_URL=http://127.0.0.1:8000 first.
  
 ## Environment variables (backend/.env)
 - DATABASE_URL: PostgreSQL connection string
